@@ -10,7 +10,7 @@ No more nested widgets everywhere — write cleaner UI code with **chained exten
 
 ## 🌟 Live Demo
 
-Try our interactive demo: [awesome_extensions_demo](https://rohitsurge99.github.io/awesome_extensions_demo/)
+Try our interactive demo: [awesome_extensions_demo]([https://rohitsurge99.github.io/awesome_extensions_demo](https://pub.dev/packages/awesome_padding_margin/install)/)
 
 ## ✨ Features
 
