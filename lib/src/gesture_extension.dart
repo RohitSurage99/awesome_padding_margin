@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
-
 /// Extension methods for adding gestures to widgets
 extension WidgetGestureX on Widget {
   /// Add onTap gesture

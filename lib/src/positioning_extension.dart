@@ -47,7 +47,7 @@ extension WidgetPositioningX on Widget {
   Widget get positionedBottomRight => Positioned(bottom: 0, right: 0, child: this);
 
   /// Position the widget at the center of a Stack
-  Widget get positionedCenter => Positioned.fill(child: this.center);
+  Widget get positionedCenter => Positioned.fill(child: center);
 
   /// Wrap with SafeArea
   Widget get safeArea => SafeArea(child: this);
